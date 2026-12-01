@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{10F9D1F5-90ED-4492-9560-976FE0DE777E}</ProjectGuid>
+    <ProjectGuid>{D44A4180-215F-D52D-4338-F18A32FF138D}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>WindowsFormsApp9</RootNamespace>
     <AssemblyName>WindowsFormsApp9</AssemblyName>
@@ -82,6 +82,42 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\background1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-new-copy-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-create-folder-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-wastebasket-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-search-file.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-write-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-data-transfer-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-open-folder-32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-search-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-local-disk-48 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-c-drive-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-c-drive-35 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\gear.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
