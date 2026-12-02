@@ -84,55 +84,22 @@
     <None Include="Resources\background1.jpg" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\Icon\icons8-new-copy-48.png" />
+    <None Include="Resources\gear.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\Icon\icons8-create-folder-48.png" />
+    <None Include="Resources\icons8-folder-94.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\Icon\icons8-wastebasket-48.png" />
+    <None Include="Resources\icons8-search-48.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\Icon\icons8-search-file.png" />
+    <None Include="Resources\icons8-txt-file-64.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\Icon\icons8-write-48.png" />
+    <None Include="Resources\icons8-i-67.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\Icon\icons8-data-transfer-48.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Icon\icons8-open-folder-32.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Icon\icons8-search-48.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Icon\icons8-local-disk-48 %281%29.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Icon\icons8-c-drive-48.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Icon\icons8-c-drive-35 %281%29.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Icon\gear.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Icon\icons8-good-signal-24.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Icon\icons8-loading-48.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Icon\icons8-clipboard-48.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Icon\icons8-delete-64.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Icon\icons8-bin-20.png" />
+    <None Include="Resources\icons8-i-671.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

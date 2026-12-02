@@ -83,9 +83,9 @@ namespace WindowsFormsApp9.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icons8_bin_20 {
+        internal static System.Drawing.Bitmap icons8_folder_94 {
             get {
-                object obj = ResourceManager.GetObject("icons8-bin-20", resourceCulture);
+                object obj = ResourceManager.GetObject("icons8-folder-94", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -93,9 +93,9 @@ namespace WindowsFormsApp9.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icons8_bin_201 {
+        internal static System.Drawing.Bitmap icons8_i_67 {
             get {
-                object obj = ResourceManager.GetObject("icons8-bin-201", resourceCulture);
+                object obj = ResourceManager.GetObject("icons8-i-67", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -103,109 +103,9 @@ namespace WindowsFormsApp9.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icons8_c_drive_35__1_ {
+        internal static System.Drawing.Bitmap icons8_i_671 {
             get {
-                object obj = ResourceManager.GetObject("icons8-c-drive-35 (1)", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icons8_c_drive_48 {
-            get {
-                object obj = ResourceManager.GetObject("icons8-c-drive-48", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icons8_clipboard_48 {
-            get {
-                object obj = ResourceManager.GetObject("icons8-clipboard-48", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icons8_create_folder_48 {
-            get {
-                object obj = ResourceManager.GetObject("icons8-create-folder-48", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icons8_data_transfer_48 {
-            get {
-                object obj = ResourceManager.GetObject("icons8-data-transfer-48", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icons8_delete_64 {
-            get {
-                object obj = ResourceManager.GetObject("icons8-delete-64", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icons8_good_signal_24 {
-            get {
-                object obj = ResourceManager.GetObject("icons8-good-signal-24", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icons8_loading_48 {
-            get {
-                object obj = ResourceManager.GetObject("icons8-loading-48", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icons8_local_disk_48__1_ {
-            get {
-                object obj = ResourceManager.GetObject("icons8-local-disk-48 (1)", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icons8_new_copy_48 {
-            get {
-                object obj = ResourceManager.GetObject("icons8-new-copy-48", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icons8_open_folder_32 {
-            get {
-                object obj = ResourceManager.GetObject("icons8-open-folder-32", resourceCulture);
+                object obj = ResourceManager.GetObject("icons8-i-671", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -223,39 +123,9 @@ namespace WindowsFormsApp9.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icons8_search_file {
+        internal static System.Drawing.Bitmap icons8_txt_file_64 {
             get {
-                object obj = ResourceManager.GetObject("icons8-search-file", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icons8_wastebasket_48 {
-            get {
-                object obj = ResourceManager.GetObject("icons8-wastebasket-48", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icons8_wastebasket_481 {
-            get {
-                object obj = ResourceManager.GetObject("icons8-wastebasket-481", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap icons8_write_48 {
-            get {
-                object obj = ResourceManager.GetObject("icons8-write-48", resourceCulture);
+                object obj = ResourceManager.GetObject("icons8-txt-file-64", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
