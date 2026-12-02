@@ -129,5 +129,15 @@ namespace WindowsFormsApp9.Properties {
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap WhatsApp_Image_2026_12_02_at_9_40_23_PM {
+            get {
+                object obj = ResourceManager.GetObject("WhatsApp Image 2026-12-02 at 9.40.23 PM", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
     }
 }
