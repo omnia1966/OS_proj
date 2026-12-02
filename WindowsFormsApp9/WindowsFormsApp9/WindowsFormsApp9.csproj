@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{10F9D1F5-90ED-4492-9560-976FE0DE777E}</ProjectGuid>
+    <ProjectGuid>{D44A4180-215F-D52D-4338-F18A32FF138D}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>WindowsFormsApp9</RootNamespace>
     <AssemblyName>WindowsFormsApp9</AssemblyName>
