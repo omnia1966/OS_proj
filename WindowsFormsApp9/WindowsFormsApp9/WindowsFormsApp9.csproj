@@ -119,5 +119,20 @@
   <ItemGroup>
     <None Include="Resources\Icon\gear.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-good-signal-24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-loading-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-clipboard-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-delete-64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon\icons8-bin-20.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
