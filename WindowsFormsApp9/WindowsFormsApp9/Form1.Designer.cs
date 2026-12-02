@@ -30,19 +30,19 @@
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
-            System.Windows.Forms.ListViewItem listViewItem1 = new System.Windows.Forms.ListViewItem(new string[] {
+            System.Windows.Forms.ListViewItem listViewItem8 = new System.Windows.Forms.ListViewItem(new string[] {
             "This PC"}, 0, System.Drawing.Color.Empty, System.Drawing.Color.Empty, new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0))));
-            System.Windows.Forms.ListViewItem listViewItem2 = new System.Windows.Forms.ListViewItem(new string[] {
+            System.Windows.Forms.ListViewItem listViewItem9 = new System.Windows.Forms.ListViewItem(new string[] {
             "Desktop"}, 1, System.Drawing.Color.Empty, System.Drawing.Color.Empty, new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0))));
-            System.Windows.Forms.ListViewItem listViewItem3 = new System.Windows.Forms.ListViewItem(new string[] {
+            System.Windows.Forms.ListViewItem listViewItem10 = new System.Windows.Forms.ListViewItem(new string[] {
             "Documents"}, 2, System.Drawing.Color.Empty, System.Drawing.Color.Empty, new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0))));
-            System.Windows.Forms.ListViewItem listViewItem4 = new System.Windows.Forms.ListViewItem(new string[] {
+            System.Windows.Forms.ListViewItem listViewItem11 = new System.Windows.Forms.ListViewItem(new string[] {
             "Pictures"}, 3, System.Drawing.Color.Empty, System.Drawing.Color.Empty, new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0))));
-            System.Windows.Forms.ListViewItem listViewItem5 = new System.Windows.Forms.ListViewItem(new string[] {
+            System.Windows.Forms.ListViewItem listViewItem12 = new System.Windows.Forms.ListViewItem(new string[] {
             "Music"}, 4, System.Drawing.Color.Empty, System.Drawing.Color.Empty, new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0))));
-            System.Windows.Forms.ListViewItem listViewItem6 = new System.Windows.Forms.ListViewItem(new string[] {
+            System.Windows.Forms.ListViewItem listViewItem13 = new System.Windows.Forms.ListViewItem(new string[] {
             "Videos"}, 5, System.Drawing.Color.Empty, System.Drawing.Color.Empty, new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0))));
-            System.Windows.Forms.ListViewItem listViewItem7 = new System.Windows.Forms.ListViewItem(new string[] {
+            System.Windows.Forms.ListViewItem listViewItem14 = new System.Windows.Forms.ListViewItem(new string[] {
             "Local Disk (C:)"}, 6, System.Drawing.Color.Empty, System.Drawing.Color.Empty, new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0))));
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
             this.tableLayoutPanel2 = new System.Windows.Forms.TableLayoutPanel();
@@ -88,6 +88,23 @@
             this.pnlquickaccess = new System.Windows.Forms.Panel();
             this.lblquickaccess = new System.Windows.Forms.Label();
             this.pnl_statusstrip = new System.Windows.Forms.Panel();
+            this.tableLayoutPanel9 = new System.Windows.Forms.TableLayoutPanel();
+            this.panel3 = new System.Windows.Forms.Panel();
+            this.lbl_state = new System.Windows.Forms.Label();
+            this.panel4 = new System.Windows.Forms.Panel();
+            this.lbl_open_val = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
+            this.label13 = new System.Windows.Forms.Label();
+            this.lbl_tot_ops_val = new System.Windows.Forms.Label();
+            this.lbl_del_val = new System.Windows.Forms.Label();
+            this.lbl_create_val = new System.Windows.Forms.Label();
+            this.label19 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.panel5 = new System.Windows.Forms.Panel();
+            this.panel6 = new System.Windows.Forms.Panel();
+            this.lbl_syn_val = new System.Windows.Forms.Label();
+            this.label9 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
@@ -96,6 +113,12 @@
             this.pic_search = new System.Windows.Forms.PictureBox();
             this.pic_browse = new System.Windows.Forms.PictureBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.pictureBox3 = new System.Windows.Forms.PictureBox();
+            this.pictureBox4 = new System.Windows.Forms.PictureBox();
+            this.pictureBox5 = new System.Windows.Forms.PictureBox();
+            this.bar_prog = new System.Windows.Forms.ProgressBar();
+            this.prog_val = new System.Windows.Forms.Label();
             this.tableLayoutPanel1.SuspendLayout();
             this.tableLayoutPanel2.SuspendLayout();
             this.tableLayoutPanel4.SuspendLayout();
@@ -109,12 +132,22 @@
             this.pnl_bath_searchbar.SuspendLayout();
             this.tableLayoutPanel8.SuspendLayout();
             this.pnlquickaccess.SuspendLayout();
+            this.pnl_statusstrip.SuspendLayout();
+            this.tableLayoutPanel9.SuspendLayout();
+            this.panel3.SuspendLayout();
+            this.panel4.SuspendLayout();
+            this.panel5.SuspendLayout();
+            this.panel6.SuspendLayout();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pic_i)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pic_txt)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pic_search)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pic_browse)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
             this.SuspendLayout();
             // 
             // tableLayoutPanel1
@@ -206,7 +239,7 @@
             // 
             // pnl_file_details
             // 
-            this.pnl_file_details.BackColor = System.Drawing.Color.White;
+            this.pnl_file_details.BackColor = System.Drawing.Color.Transparent;
             this.pnl_file_details.Controls.Add(this.panel2);
             this.pnl_file_details.Controls.Add(this.pic_txt);
             this.pnl_file_details.Controls.Add(this.tbl_txt);
@@ -219,6 +252,7 @@
             // 
             // panel2
             // 
+            this.panel2.BackColor = System.Drawing.Color.Transparent;
             this.panel2.Controls.Add(this.lbl_txt);
             this.panel2.Controls.Add(this.pic_i);
             this.panel2.Location = new System.Drawing.Point(3, -12);
@@ -240,9 +274,11 @@
             // 
             // tbl_txt
             // 
+            this.tbl_txt.AutoSize = true;
+            this.tbl_txt.BackColor = System.Drawing.Color.White;
             this.tbl_txt.ColumnCount = 2;
-            this.tbl_txt.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 36.65768F));
-            this.tbl_txt.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 63.34232F));
+            this.tbl_txt.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 26.95418F));
+            this.tbl_txt.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 73.04582F));
             this.tbl_txt.Controls.Add(this.lbl_name, 0, 0);
             this.tbl_txt.Controls.Add(this.lbl_full_path, 0, 1);
             this.tbl_txt.Controls.Add(this.label6, 1, 1);
@@ -295,7 +331,9 @@
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(138, 26);
+            this.label6.BackColor = System.Drawing.Color.Transparent;
+            this.label6.ForeColor = System.Drawing.Color.Black;
+            this.label6.Location = new System.Drawing.Point(103, 26);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(44, 16);
             this.label6.TabIndex = 3;
@@ -315,7 +353,9 @@
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(138, 52);
+            this.label8.BackColor = System.Drawing.Color.Transparent;
+            this.label8.ForeColor = System.Drawing.Color.Black;
+            this.label8.Location = new System.Drawing.Point(103, 52);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(44, 16);
             this.label8.TabIndex = 5;
@@ -335,7 +375,9 @@
             // label10
             // 
             this.label10.AutoSize = true;
-            this.label10.Location = new System.Drawing.Point(138, 78);
+            this.label10.BackColor = System.Drawing.Color.Transparent;
+            this.label10.ForeColor = System.Drawing.Color.Black;
+            this.label10.Location = new System.Drawing.Point(103, 78);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(51, 16);
             this.label10.TabIndex = 7;
@@ -355,7 +397,9 @@
             // label12
             // 
             this.label12.AutoSize = true;
-            this.label12.Location = new System.Drawing.Point(138, 104);
+            this.label12.BackColor = System.Drawing.Color.Transparent;
+            this.label12.ForeColor = System.Drawing.Color.Black;
+            this.label12.Location = new System.Drawing.Point(103, 104);
             this.label12.Name = "label12";
             this.label12.Size = new System.Drawing.Size(51, 16);
             this.label12.TabIndex = 9;
@@ -375,7 +419,9 @@
             // label14
             // 
             this.label14.AutoSize = true;
-            this.label14.Location = new System.Drawing.Point(138, 130);
+            this.label14.BackColor = System.Drawing.Color.Transparent;
+            this.label14.ForeColor = System.Drawing.Color.Black;
+            this.label14.Location = new System.Drawing.Point(103, 130);
             this.label14.Name = "label14";
             this.label14.Size = new System.Drawing.Size(51, 16);
             this.label14.TabIndex = 11;
@@ -395,7 +441,9 @@
             // label16
             // 
             this.label16.AutoSize = true;
-            this.label16.Location = new System.Drawing.Point(138, 156);
+            this.label16.BackColor = System.Drawing.Color.Transparent;
+            this.label16.ForeColor = System.Drawing.Color.Black;
+            this.label16.Location = new System.Drawing.Point(103, 156);
             this.label16.Name = "label16";
             this.label16.Size = new System.Drawing.Size(51, 16);
             this.label16.TabIndex = 13;
@@ -404,7 +452,9 @@
             // lbl_txtname
             // 
             this.lbl_txtname.AutoSize = true;
-            this.lbl_txtname.Location = new System.Drawing.Point(138, 0);
+            this.lbl_txtname.BackColor = System.Drawing.Color.Transparent;
+            this.lbl_txtname.ForeColor = System.Drawing.Color.Black;
+            this.lbl_txtname.Location = new System.Drawing.Point(103, 0);
             this.lbl_txtname.Name = "lbl_txtname";
             this.lbl_txtname.Size = new System.Drawing.Size(44, 16);
             this.lbl_txtname.TabIndex = 1;
@@ -586,13 +636,13 @@
             this.lstquickaccess.FullRowSelect = true;
             this.lstquickaccess.HideSelection = false;
             this.lstquickaccess.Items.AddRange(new System.Windows.Forms.ListViewItem[] {
-            listViewItem1,
-            listViewItem2,
-            listViewItem3,
-            listViewItem4,
-            listViewItem5,
-            listViewItem6,
-            listViewItem7});
+            listViewItem8,
+            listViewItem9,
+            listViewItem10,
+            listViewItem11,
+            listViewItem12,
+            listViewItem13,
+            listViewItem14});
             this.lstquickaccess.LargeImageList = this.imgquickaccess;
             this.lstquickaccess.Location = new System.Drawing.Point(3, 51);
             this.lstquickaccess.Name = "lstquickaccess";
@@ -641,11 +691,229 @@
             // 
             // pnl_statusstrip
             // 
+            this.pnl_statusstrip.Controls.Add(this.tableLayoutPanel9);
             this.pnl_statusstrip.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnl_statusstrip.Location = new System.Drawing.Point(3, 755);
             this.pnl_statusstrip.Name = "pnl_statusstrip";
             this.pnl_statusstrip.Size = new System.Drawing.Size(1439, 56);
             this.pnl_statusstrip.TabIndex = 2;
+            // 
+            // tableLayoutPanel9
+            // 
+            this.tableLayoutPanel9.ColumnCount = 7;
+            this.tableLayoutPanel9.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 14F));
+            this.tableLayoutPanel9.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 8F));
+            this.tableLayoutPanel9.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 36F));
+            this.tableLayoutPanel9.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 8F));
+            this.tableLayoutPanel9.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tableLayoutPanel9.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 9F));
+            this.tableLayoutPanel9.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tableLayoutPanel9.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.tableLayoutPanel9.Controls.Add(this.panel3, 0, 0);
+            this.tableLayoutPanel9.Controls.Add(this.panel4, 2, 0);
+            this.tableLayoutPanel9.Controls.Add(this.panel5, 4, 0);
+            this.tableLayoutPanel9.Controls.Add(this.panel6, 6, 0);
+            this.tableLayoutPanel9.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tableLayoutPanel9.Location = new System.Drawing.Point(0, 0);
+            this.tableLayoutPanel9.Name = "tableLayoutPanel9";
+            this.tableLayoutPanel9.Padding = new System.Windows.Forms.Padding(2);
+            this.tableLayoutPanel9.RowCount = 1;
+            this.tableLayoutPanel9.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tableLayoutPanel9.Size = new System.Drawing.Size(1439, 56);
+            this.tableLayoutPanel9.TabIndex = 0;
+            this.tableLayoutPanel9.Paint += new System.Windows.Forms.PaintEventHandler(this.tableLayoutPanel9_Paint);
+            // 
+            // panel3
+            // 
+            this.panel3.Controls.Add(this.lbl_state);
+            this.panel3.Controls.Add(this.pictureBox2);
+            this.panel3.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel3.Location = new System.Drawing.Point(5, 5);
+            this.panel3.Name = "panel3";
+            this.panel3.Size = new System.Drawing.Size(191, 46);
+            this.panel3.TabIndex = 0;
+            // 
+            // lbl_state
+            // 
+            this.lbl_state.AutoSize = true;
+            this.lbl_state.BackColor = System.Drawing.Color.Transparent;
+            this.lbl_state.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_state.Location = new System.Drawing.Point(59, 14);
+            this.lbl_state.Name = "lbl_state";
+            this.lbl_state.Size = new System.Drawing.Size(70, 18);
+            this.lbl_state.TabIndex = 1;
+            this.lbl_state.Text = "Ready...";
+            // 
+            // panel4
+            // 
+            this.panel4.Controls.Add(this.label19);
+            this.panel4.Controls.Add(this.lbl_create_val);
+            this.panel4.Controls.Add(this.lbl_del_val);
+            this.panel4.Controls.Add(this.lbl_tot_ops_val);
+            this.panel4.Controls.Add(this.label13);
+            this.panel4.Controls.Add(this.label7);
+            this.panel4.Controls.Add(this.label5);
+            this.panel4.Controls.Add(this.lbl_open_val);
+            this.panel4.Controls.Add(this.pictureBox3);
+            this.panel4.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel4.Location = new System.Drawing.Point(210, 5);
+            this.panel4.Name = "panel4";
+            this.panel4.Size = new System.Drawing.Size(501, 46);
+            this.panel4.TabIndex = 1;
+            // 
+            // lbl_open_val
+            // 
+            this.lbl_open_val.AutoSize = true;
+            this.lbl_open_val.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_open_val.ForeColor = System.Drawing.Color.Navy;
+            this.lbl_open_val.Location = new System.Drawing.Point(484, 14);
+            this.lbl_open_val.Name = "lbl_open_val";
+            this.lbl_open_val.Size = new System.Drawing.Size(17, 18);
+            this.lbl_open_val.TabIndex = 2;
+            this.lbl_open_val.Text = "2";
+            this.lbl_open_val.Click += new System.EventHandler(this.label4_Click);
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.Navy;
+            this.label5.Location = new System.Drawing.Point(216, 14);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(72, 18);
+            this.label5.TabIndex = 3;
+            this.label5.Text = "Created:";
+            this.label5.Click += new System.EventHandler(this.label5_Click);
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.BackColor = System.Drawing.Color.Transparent;
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.ForeColor = System.Drawing.Color.Navy;
+            this.label7.Location = new System.Drawing.Point(55, 14);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(146, 18);
+            this.label7.TabIndex = 4;
+            this.label7.Text = "Operations Count:";
+            // 
+            // label13
+            // 
+            this.label13.AutoSize = true;
+            this.label13.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label13.ForeColor = System.Drawing.Color.Navy;
+            this.label13.Location = new System.Drawing.Point(413, 14);
+            this.label13.Name = "label13";
+            this.label13.Size = new System.Drawing.Size(71, 18);
+            this.label13.TabIndex = 7;
+            this.label13.Text = "Opened:";
+            this.label13.Click += new System.EventHandler(this.label13_Click);
+            // 
+            // lbl_tot_ops_val
+            // 
+            this.lbl_tot_ops_val.AutoSize = true;
+            this.lbl_tot_ops_val.BackColor = System.Drawing.Color.Transparent;
+            this.lbl_tot_ops_val.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_tot_ops_val.ForeColor = System.Drawing.Color.Navy;
+            this.lbl_tot_ops_val.Location = new System.Drawing.Point(196, 14);
+            this.lbl_tot_ops_val.Name = "lbl_tot_ops_val";
+            this.lbl_tot_ops_val.Size = new System.Drawing.Size(17, 18);
+            this.lbl_tot_ops_val.TabIndex = 8;
+            this.lbl_tot_ops_val.Text = "6";
+            // 
+            // lbl_del_val
+            // 
+            this.lbl_del_val.AutoSize = true;
+            this.lbl_del_val.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_del_val.ForeColor = System.Drawing.Color.Navy;
+            this.lbl_del_val.Location = new System.Drawing.Point(390, 14);
+            this.lbl_del_val.Name = "lbl_del_val";
+            this.lbl_del_val.Size = new System.Drawing.Size(17, 18);
+            this.lbl_del_val.TabIndex = 9;
+            this.lbl_del_val.Text = "2";
+            // 
+            // lbl_create_val
+            // 
+            this.lbl_create_val.AutoSize = true;
+            this.lbl_create_val.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_create_val.ForeColor = System.Drawing.Color.Navy;
+            this.lbl_create_val.Location = new System.Drawing.Point(291, 14);
+            this.lbl_create_val.Name = "lbl_create_val";
+            this.lbl_create_val.Size = new System.Drawing.Size(17, 18);
+            this.lbl_create_val.TabIndex = 10;
+            this.lbl_create_val.Text = "2";
+            this.lbl_create_val.Click += new System.EventHandler(this.lbl_create_val_Click);
+            // 
+            // label19
+            // 
+            this.label19.AutoSize = true;
+            this.label19.BackColor = System.Drawing.Color.Transparent;
+            this.label19.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label19.ForeColor = System.Drawing.Color.Navy;
+            this.label19.Location = new System.Drawing.Point(314, 14);
+            this.label19.Name = "label19";
+            this.label19.Size = new System.Drawing.Size(70, 18);
+            this.label19.TabIndex = 11;
+            this.label19.Text = "Deleted:";
+            this.label19.Click += new System.EventHandler(this.label19_Click);
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.ForeColor = System.Drawing.Color.MediumSeaGreen;
+            this.label3.Location = new System.Drawing.Point(75, 16);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(139, 18);
+            this.label3.TabIndex = 0;
+            this.label3.Text = "Synchronization: ";
+            this.label3.Click += new System.EventHandler(this.label3_Click);
+            // 
+            // panel5
+            // 
+            this.panel5.Controls.Add(this.lbl_syn_val);
+            this.panel5.Controls.Add(this.label3);
+            this.panel5.Controls.Add(this.pictureBox4);
+            this.panel5.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel5.Location = new System.Drawing.Point(725, 5);
+            this.panel5.Name = "panel5";
+            this.panel5.Size = new System.Drawing.Size(346, 46);
+            this.panel5.TabIndex = 2;
+            // 
+            // panel6
+            // 
+            this.panel6.Controls.Add(this.prog_val);
+            this.panel6.Controls.Add(this.bar_prog);
+            this.panel6.Controls.Add(this.label9);
+            this.panel6.Controls.Add(this.pictureBox5);
+            this.panel6.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel6.Location = new System.Drawing.Point(1086, 5);
+            this.panel6.Name = "panel6";
+            this.panel6.Size = new System.Drawing.Size(348, 46);
+            this.panel6.TabIndex = 3;
+            // 
+            // lbl_syn_val
+            // 
+            this.lbl_syn_val.AutoSize = true;
+            this.lbl_syn_val.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_syn_val.ForeColor = System.Drawing.Color.MediumSeaGreen;
+            this.lbl_syn_val.Location = new System.Drawing.Point(214, 16);
+            this.lbl_syn_val.Name = "lbl_syn_val";
+            this.lbl_syn_val.Size = new System.Drawing.Size(101, 18);
+            this.lbl_syn_val.TabIndex = 3;
+            this.lbl_syn_val.Text = "Using Mutex";
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label9.ForeColor = System.Drawing.Color.Navy;
+            this.label9.Location = new System.Drawing.Point(71, 16);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(99, 18);
+            this.label9.TabIndex = 4;
+            this.label9.Text = "Disk Space:";
+            this.label9.Click += new System.EventHandler(this.label9_Click);
             // 
             // panel1
             // 
@@ -702,7 +970,7 @@
             // 
             this.pic_txt.BackColor = System.Drawing.Color.White;
             this.pic_txt.Image = global::WindowsFormsApp9.Properties.Resources.WhatsApp_Image_2026_12_02_at_9_40_23_PM;
-            this.pic_txt.Location = new System.Drawing.Point(3, 47);
+            this.pic_txt.Location = new System.Drawing.Point(6, 47);
             this.pic_txt.Name = "pic_txt";
             this.pic_txt.Size = new System.Drawing.Size(108, 176);
             this.pic_txt.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -743,6 +1011,70 @@
             this.pictureBox1.TabIndex = 1;
             this.pictureBox1.TabStop = false;
             // 
+            // pictureBox2
+            // 
+            this.pictureBox2.BackColor = System.Drawing.Color.Transparent;
+            this.pictureBox2.Image = global::WindowsFormsApp9.Properties.Resources.icons8_check_mark_48;
+            this.pictureBox2.Location = new System.Drawing.Point(0, 0);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(53, 51);
+            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox2.TabIndex = 0;
+            this.pictureBox2.TabStop = false;
+            // 
+            // pictureBox3
+            // 
+            this.pictureBox3.BackColor = System.Drawing.Color.Transparent;
+            this.pictureBox3.Image = global::WindowsFormsApp9.Properties.Resources.icons8_signal_64;
+            this.pictureBox3.Location = new System.Drawing.Point(3, 0);
+            this.pictureBox3.Name = "pictureBox3";
+            this.pictureBox3.Size = new System.Drawing.Size(54, 46);
+            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox3.TabIndex = 0;
+            this.pictureBox3.TabStop = false;
+            // 
+            // pictureBox4
+            // 
+            this.pictureBox4.Image = global::WindowsFormsApp9.Properties.Resources.icons8_lock_94;
+            this.pictureBox4.Location = new System.Drawing.Point(0, 2);
+            this.pictureBox4.Name = "pictureBox4";
+            this.pictureBox4.Size = new System.Drawing.Size(53, 46);
+            this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox4.TabIndex = 2;
+            this.pictureBox4.TabStop = false;
+            this.pictureBox4.Click += new System.EventHandler(this.pictureBox4_Click);
+            // 
+            // pictureBox5
+            // 
+            this.pictureBox5.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pictureBox5.Image = global::WindowsFormsApp9.Properties.Resources.icons8_local_disk_48;
+            this.pictureBox5.Location = new System.Drawing.Point(0, 0);
+            this.pictureBox5.Name = "pictureBox5";
+            this.pictureBox5.Size = new System.Drawing.Size(348, 46);
+            this.pictureBox5.TabIndex = 3;
+            this.pictureBox5.TabStop = false;
+            this.pictureBox5.Click += new System.EventHandler(this.pictureBox5_Click);
+            // 
+            // bar_prog
+            // 
+            this.bar_prog.Location = new System.Drawing.Point(177, 14);
+            this.bar_prog.Name = "bar_prog";
+            this.bar_prog.Size = new System.Drawing.Size(100, 18);
+            this.bar_prog.Style = System.Windows.Forms.ProgressBarStyle.Continuous;
+            this.bar_prog.TabIndex = 5;
+            this.bar_prog.Value = 68;
+            // 
+            // prog_val
+            // 
+            this.prog_val.AutoSize = true;
+            this.prog_val.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.prog_val.ForeColor = System.Drawing.Color.Navy;
+            this.prog_val.Location = new System.Drawing.Point(284, 15);
+            this.prog_val.Name = "prog_val";
+            this.prog_val.Size = new System.Drawing.Size(40, 18);
+            this.prog_val.TabIndex = 6;
+            this.prog_val.Text = "68%";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -758,6 +1090,7 @@
             this.tableLayoutPanel4.ResumeLayout(false);
             this.tableLayoutPanel5.ResumeLayout(false);
             this.pnl_file_details.ResumeLayout(false);
+            this.pnl_file_details.PerformLayout();
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
             this.tbl_txt.ResumeLayout(false);
@@ -770,6 +1103,16 @@
             this.tableLayoutPanel8.ResumeLayout(false);
             this.pnlquickaccess.ResumeLayout(false);
             this.pnlquickaccess.PerformLayout();
+            this.pnl_statusstrip.ResumeLayout(false);
+            this.tableLayoutPanel9.ResumeLayout(false);
+            this.panel3.ResumeLayout(false);
+            this.panel3.PerformLayout();
+            this.panel4.ResumeLayout(false);
+            this.panel4.PerformLayout();
+            this.panel5.ResumeLayout(false);
+            this.panel5.PerformLayout();
+            this.panel6.ResumeLayout(false);
+            this.panel6.PerformLayout();
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pic_i)).EndInit();
@@ -777,6 +1120,10 @@
             ((System.ComponentModel.ISupportInitialize)(this.pic_search)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pic_browse)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -835,6 +1182,29 @@
         private System.Windows.Forms.Label lbl_txtname;
         private System.Windows.Forms.PictureBox pic_i;
         private System.Windows.Forms.Label lbl_txt;
+        private System.Windows.Forms.PictureBox pictureBox2;
+        private System.Windows.Forms.TableLayoutPanel tableLayoutPanel9;
+        private System.Windows.Forms.Panel panel3;
+        private System.Windows.Forms.Label lbl_state;
+        private System.Windows.Forms.Panel panel4;
+        private System.Windows.Forms.PictureBox pictureBox3;
+        private System.Windows.Forms.Label label19;
+        private System.Windows.Forms.Label lbl_create_val;
+        private System.Windows.Forms.Label lbl_del_val;
+        private System.Windows.Forms.Label lbl_tot_ops_val;
+        private System.Windows.Forms.Label label13;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label lbl_open_val;
+        private System.Windows.Forms.PictureBox pictureBox4;
+        private System.Windows.Forms.PictureBox pictureBox5;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Panel panel5;
+        private System.Windows.Forms.Panel panel6;
+        private System.Windows.Forms.Label lbl_syn_val;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Label prog_val;
+        private System.Windows.Forms.ProgressBar bar_prog;
     }
 }
 

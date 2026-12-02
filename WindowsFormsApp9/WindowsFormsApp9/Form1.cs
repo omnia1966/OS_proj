@@ -265,7 +265,56 @@ namespace WindowsFormsApp9
             AddExplorerRow("Notes.txt", "Text Document", "2 KB", "11/02/2026 08:25 PM", 1);
             AddExplorerRow("Photo.png", "PNG File", "245 KB", "11/02/2026 08:30 PM", 2);
         }
-    
+
+        private void tableLayoutPanel9_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void label19_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label9_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label13_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lbl_create_val_Click(object sender, EventArgs e)
+        {
+
+        }
     }
     
 }

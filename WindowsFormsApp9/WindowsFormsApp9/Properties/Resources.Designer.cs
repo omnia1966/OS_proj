@@ -83,6 +83,16 @@ namespace WindowsFormsApp9.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap icons8_check_mark_48 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-check-mark-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icons8_folder_94 {
             get {
                 object obj = ResourceManager.GetObject("icons8-folder-94", resourceCulture);
@@ -113,6 +123,26 @@ namespace WindowsFormsApp9.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap icons8_local_disk_48 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-local-disk-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_lock_94 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-lock-94", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icons8_search_48 {
             get {
                 object obj = ResourceManager.GetObject("icons8-search-48", resourceCulture);
@@ -123,9 +153,49 @@ namespace WindowsFormsApp9.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap icons8_signal_64 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-signal-64", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icons8_txt_file_64 {
             get {
                 object obj = ResourceManager.GetObject("icons8-txt-file-64", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap WhatsApp_Image_2026_12_02_at_11_41_56_PM {
+            get {
+                object obj = ResourceManager.GetObject("WhatsApp Image 2026-12-02 at 11.41.56 PM", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap WhatsApp_Image_2026_12_02_at_11_411 {
+            get {
+                object obj = ResourceManager.GetObject("WhatsApp Image 2026-12-02 at 11.411", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap WhatsApp_Image_2026_12_02_at_11_47_31_PM {
+            get {
+                object obj = ResourceManager.GetObject("WhatsApp Image 2026-12-02 at 11.47.31 PM", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

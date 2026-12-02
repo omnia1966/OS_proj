@@ -106,5 +106,26 @@
   <ItemGroup>
     <None Include="Resources\WhatsApp Image 2026-12-02 at 9.40.23 PM.jpeg" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-check-mark-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-signal-64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2026-12-02 at 11.41.56 PM.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2026-12-02 at 11.41.56 PM1.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2026-12-02 at 11.47.31 PM.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-lock-94.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-local-disk-48.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
